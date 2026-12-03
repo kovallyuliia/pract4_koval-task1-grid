@@ -1,0 +1,89 @@
+body {
+    margin: 0;
+    padding-top: 35px;
+    font-family: "Open Sans", sans-serif;
+    background-color: #e5e5e5;
+}
+
+h1 {
+    margin: 0;
+    text-align: center;
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 46px;
+    font-weight: 300;
+}
+
+.subtitle {
+    margin: 22px 0 30px 0;
+    text-align: center;
+    font-size: 12px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: 228px 228px 228px 228px;
+    grid-template-rows: 274px 60px 317px;
+    justify-content: center;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.team {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.employer {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.builder {
+    grid-row: 3;
+}
+
+.years {
+    grid-row: 3;
+    background-color: #ef7f05;
+    color: white;
+}
+
+.projects {
+    background-color: white;
+}
+
+.stat {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: "Roboto Condensed", sans-serif;
+}
+
+.stat h2 {
+    margin: 0;
+    font-size: 56px;
+}
+
+.projects h2 {
+    color: #ef7f05;
+}
+
+.stat p {
+    margin: 15px 0 0 0;
+    font-size: 18px;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.footer a {
+    color: black;
+}
